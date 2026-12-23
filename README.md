@@ -1,5 +1,5 @@
 # cs_bomb_timer
-bomb from csgo timer aplication
+bomb from csgo timer application
 
 
 this program is terrible, but sometimes it works, so why not use it.
